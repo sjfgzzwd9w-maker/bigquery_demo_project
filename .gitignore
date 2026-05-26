@@ -1,3 +1,7 @@
 target/
 logs/
 dbt_packages/
+data/
+.venv/
+.DS_Store
+.venv/
